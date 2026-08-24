@@ -2,6 +2,12 @@
 
 Ejercicio de control de versiones con Git y GitHub.
 
+## Repositorio
+
+- **Repositorio:** https://github.com/Aaron-1990/control-de-versiones
+- **Rama de trabajo:** https://github.com/Aaron-1990/control-de-versiones/tree/feature-aaron
+- **Historial de commits:** https://github.com/Aaron-1990/control-de-versiones/commits/feature-aaron
+
 ## Objetivo
 
 Practicar el flujo basico de trabajo con ramas: crear un repositorio, trabajar
@@ -25,6 +31,21 @@ cambios mediante commits con mensajes descriptivos.
 | `git add <archivo>` | Prepara los cambios para el commit |
 | `git commit -m "<mensaje>"` | Registra los cambios en el historial |
 | `git push -u origin feature-aaron` | Publica la rama en el repositorio remoto |
+
+## Cambios realizados en la rama `feature-aaron`
+
+| # | Cambio | Archivo |
+|---|--------|---------|
+| 1 | Modificar un archivo existente | `README.md` — se documenta el flujo de trabajo y los comandos utilizados |
+| 2 | Agregar un archivo nuevo | `CHANGELOG.md` — bitacora de cambios por rama |
+
+## Historial de commits
+
+```
+613cdb1  Agrega CHANGELOG con el registro de cambios por rama   (feature-aaron)
+db48f74  Documenta el flujo de trabajo con ramas en el README   (feature-aaron)
+a392bf1  Inicializa repositorio con README y gitignore          (main)
+```
 
 ## Autor
 
